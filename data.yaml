@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['kiwi_bueno', 'kiwi_malo']
+
+roboflow:
+  workspace: kiwidataset
+  project: kiwiclass-uovnk
+  version: 2
+  license: Private
+  url: https://app.roboflow.com/kiwidataset/kiwiclass-uovnk/2
